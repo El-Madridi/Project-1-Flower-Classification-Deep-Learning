@@ -297,6 +297,11 @@ def build_cache(data_dir=DATA_DIR, size=IMG_SIZE, force=False):
         if meta.get("size") == size and meta.get("fingerprint") == fingerprint and all((CACHE_DIR / (n+".npy")).exists() for n in ("pool_X","pool_y","test_X","test_y")):
             return meta
 
+    # Never overwrite the original cache when trained artifacts depend on it.
+    # Legacy fingerprints include mtimes; a copied dataset may not match.
+    if (ART_DIR / "split.json").exists() or any(RUNS_DIR.glob("*/best.pt")) or (ART_DIR / "qwen").exists():
+        raise RuntimeError("Cache missing or fingerprint changed. Restore the original cache and dataset together; do not rebuild over completed artifacts. For a fresh experiment use a separate project directory.")
+
     dirs = find_tfrecord_dirs(data_dir, size)
     unl = None
     if dirs:
@@ -656,6 +661,8 @@ def train_model(model, name, loaders, epochs, lr, *, config=None, head_params=No
                                        scheduler="OneCycle", amp=use_amp, seed=SEED),
                 total_params=total_p, trainable_params=train_p,
                 train_loss=[], train_acc=[], val_loss=[], val_acc=[], epoch_time=[])
+    if patience is not None:
+        hist["config"]["patience"] = patience
     best_acc, best_epoch, bad = -1.0, -1, 0
     t_start = time.time()
     print(f"== {name} | params {total_p/1e6:.1f}M (trainable {train_p/1e6:.2f}M) | device {device}")
@@ -671,6 +678,8 @@ def train_model(model, name, loaders, epochs, lr, *, config=None, head_params=No
         torch.set_rng_state(state["torch_rng"]); random.setstate(state["python_rng"]); np.random.set_state(state["numpy_rng"])
         if device.type == "cuda": torch.cuda.set_rng_state_all(state["cuda_rng"])
         loaders["train"].generator.set_state(state["loader_rng"])
+    if patience and bad >= patience:
+        start_epoch = epochs + 1
     for ep in range(start_epoch, epochs + 1):
         t0 = time.time()
         _set_train_mode(model)
@@ -686,9 +695,11 @@ def train_model(model, name, loaders, epochs, lr, *, config=None, head_params=No
             if grad_clip:
                 scaler.unscale_(opt)
                 nn.utils.clip_grad_norm_([p for g in opt.param_groups for p in g["params"]], grad_clip)
+            previous_scale = scaler.get_scale()
             scaler.step(opt)
             scaler.update()
-            sched.step()
+            if not use_amp or scaler.get_scale() >= previous_scale:
+                sched.step()
             run_loss += loss.item() * len(y)
             run_correct += (out.argmax(1) == y).sum().item()
             seen += len(y)

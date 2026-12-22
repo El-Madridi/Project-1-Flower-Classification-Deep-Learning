@@ -4,46 +4,46 @@
       "model": "Custom CNN",
       "accuracy": 0.78987,
       "macro_f1": 0.76632,
-      "ms_per_image": 0.86015,
+      "ms_per_image": 0.68505,
       "invalid_rate": 0.0,
       "params_M": 2.37287,
       "train_min": 31.80328
     },
     {
       "model": "VGG16",
-      "accuracy": 0.80065,
-      "macro_f1": 0.74614,
-      "ms_per_image": 12.82079,
+      "accuracy": 0.8785,
+      "macro_f1": 0.85457,
+      "ms_per_image": 5.92953,
       "invalid_rate": 0.0,
       "params_M": 134.68663,
-      "train_min": 5.49495
+      "train_min": 37.97315
     },
     {
       "model": "ResNet50",
-      "accuracy": 0.88901,
-      "macro_f1": 0.86769,
-      "ms_per_image": 4.66057,
+      "accuracy": 0.92161,
+      "macro_f1": 0.91873,
+      "ms_per_image": 2.74395,
       "invalid_rate": 0.0,
       "params_M": 23.72113,
-      "train_min": 6.47173
+      "train_min": 24.5082
     },
     {
       "model": "GoogLeNet",
-      "accuracy": 0.79903,
-      "macro_f1": 0.7483,
-      "ms_per_image": 2.44707,
+      "accuracy": 0.86719,
+      "macro_f1": 0.85371,
+      "ms_per_image": 1.75756,
       "invalid_rate": 0.0,
       "params_M": 5.7065,
-      "train_min": 2.93634
+      "train_min": 13.41014
     },
     {
       "model": "CNN Ensemble",
-      "accuracy": 0.88173,
-      "macro_f1": 0.86112,
-      "ms_per_image": 20.79213,
+      "accuracy": 0.91999,
+      "macro_f1": 0.9167,
+      "ms_per_image": 10.43242,
       "invalid_rate": 0.0,
-      "params_M": 166.48714,
-      "train_min": 46.7063
+      "params_M": 164.11426,
+      "train_min": 75.89149
     },
     {
       "model": "Qwen-VL (zero-shot)",
@@ -55,82 +55,67 @@
       "train_min": 0.0
     }
   ],
-  "best_variant": "hard_all",
+  "best_variant": "soft_pretrained",
   "ensemble_vs_best_single": {
     "best_single": "ResNet50",
-    "best_single_acc": 0.8890086206896551,
-    "ensemble_acc": 0.8817349137931034,
-    "fixed": 89,
-    "broken": 116,
-    "net_improvement": -27,
-    "gain_pp": -0.7273706896551713
+    "best_single_acc": 0.9216056034482759,
+    "ensemble_acc": 0.919989224137931,
+    "fixed": 58,
+    "broken": 64,
+    "net_improvement": -6,
+    "gain_pp": -0.1616379310344862
   },
   "worst_classes": [
     [
       "sweet pea",
-      0.0
-    ],
-    [
-      "canterbury bells",
-      0.5
-    ],
-    [
-      "siam tulip",
-      0.5
-    ],
-    [
-      "garden phlox",
-      0.6
-    ],
-    [
-      "sword lily",
-      0.6206896551724138
+      0.4444444444444444
     ],
     [
       "cosmos",
       0.6666666666666666
     ],
     [
-      "globe-flower",
-      0.6666666666666666
+      "carnation",
+      0.7272727272727273
     ],
     [
       "camellia",
-      0.676923076923077
+      0.7297297297297297
     ],
     [
-      "carnation",
-      0.7037037037037037
+      "siam tulip",
+      0.75
     ],
     [
-      "balloon flower",
-      0.7083333333333334
+      "primula",
+      0.8
+    ],
+    [
+      "windflower",
+      0.8133333333333334
+    ],
+    [
+      "japanese anemone",
+      0.8235294117647058
+    ],
+    [
+      "clematis",
+      0.8235294117647058
+    ],
+    [
+      "daffodil",
+      0.8275862068965517
     ]
   ],
   "top_confusions_ensemble": [
     [
-      "morning glory",
-      "wild rose",
-      8
-    ],
-    [
       "camellia",
       "rose",
-      8
-    ],
-    [
-      "carnation",
-      "rose",
-      7
+      6
     ],
     [
       "windflower",
       "wild geranium",
-      7
-    ],
-    [
-      "common tulip",
-      "rose",
       5
     ],
     [
@@ -139,13 +124,8 @@
       5
     ],
     [
-      "grape hyacinth",
-      "iris",
-      4
-    ],
-    [
-      "artichoke",
-      "spear thistle",
+      "carnation",
+      "rose",
       4
     ],
     [
@@ -154,9 +134,29 @@
       4
     ],
     [
-      "lotus",
-      "water lily",
-      4
+      "common tulip",
+      "rose",
+      3
+    ],
+    [
+      "wild rose",
+      "wild geranium",
+      3
+    ],
+    [
+      "grape hyacinth",
+      "iris",
+      3
+    ],
+    [
+      "artichoke",
+      "spear thistle",
+      3
+    ],
+    [
+      "carnation",
+      "camellia",
+      3
     ]
   ],
   "qwen": {
@@ -232,10 +232,10 @@
   },
   "training_summary": {
     "cnn_architectures": 4,
-    "experiments": 20,
-    "total_epochs": 186,
-    "total_training_minutes": 205.13986440499622,
-    "total_training_hours": 3.4189977400832703
+    "experiments": 23,
+    "total_epochs": 216,
+    "total_training_minutes": 281.03135919968287,
+    "total_training_hours": 4.683855986661381
   },
   "best_models": {
     "accuracy": "ResNet50",
@@ -244,17 +244,17 @@
   },
   "per_class_analysis": {
     "classes_analyzed": 104,
-    "macro_f1": 0.8611236831983562,
-    "pearson_correlation": 0.10622234531228153,
-    "spearman_correlation": -0.04925611819500511
+    "macro_f1": 0.9167017508800009,
+    "pearson_correlation": 0.020913549360310795,
+    "spearman_correlation": -0.17455227788122427
   },
   "limitations": [
-    "Pretrained CNN training epochs were reduced due to time and hardware constraints.",
+    "Original pretrained CNN training epochs were reduced due to time and hardware constraints; three extended runs were added after initial test evaluation. Updated test results are not independent first-use estimates.",
     "Ensemble inference time is estimated from individual model forward times and combination time.",
     "Automatic regeneration of the deduplicated split from scratch was not fully verified.",
     "Class imbalance may affect per-class performance.",
     "Hard voting scores are not calibrated probabilities.",
-    "Qwen inference used different image subsets on RTX 2050 and Tesla T4; timing is not a controlled benchmark.",
+    "Qwen follow-up inference uses one GPU; original mixed-device results are archived.",
     "Cached CNN predictions are checked against label order, not independently regenerated unless RECOMPUTE_CNN is enabled."
   ]
 }

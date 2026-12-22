@@ -1,21 +1,20 @@
 {
-  "variant": "hard_all",
+  "variant": "soft_pretrained",
   "selected_using": "validation",
   "included_models": [
-    "Custom CNN",
     "VGG16",
     "ResNet50",
     "GoogLeNet"
   ],
   "test_images": 3712,
-  "test_accuracy": 0.8817349137931034,
-  "macro_f1": 0.8611236831983562,
-  "estimated_ms_per_image": 20.79212834038619,
-  "combination_ms_per_image": 0.0035509159370749016,
+  "test_accuracy": 0.919989224137931,
+  "macro_f1": 0.9167017508800009,
+  "estimated_ms_per_image": 10.43241821124521,
+  "combination_ms_per_image": 0.0013789062591215418,
   "best_single_cnn": "ResNet50",
-  "best_single_accuracy": 0.8890086206896551,
-  "gain_pp": -0.7273706896551713,
-  "fixed_images": 89,
-  "broken_images": 116,
-  "net_improvement": -27
+  "best_single_accuracy": 0.9216056034482759,
+  "gain_pp": -0.1616379310344862,
+  "fixed_images": 58,
+  "broken_images": 64,
+  "net_improvement": -6
 }

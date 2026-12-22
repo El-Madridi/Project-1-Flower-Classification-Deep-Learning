@@ -7,13 +7,13 @@ Final Project 01 | Petals to the Metal | 104 classes
 | Model | Test accuracy | Macro F1 |
 |---|---:|---:|
 | Custom CNN | 78.987% | 76.632% |
-| VGG16 | 80.065% | 74.614% |
-| ResNet50 | 88.901% | 86.769% |
-| GoogLeNet | 79.903% | 74.830% |
-| CNN Ensemble | 88.173% | 86.112% |
+| VGG16 | 87.85% | 85.46% |
+| ResNet50 | 92.16% | 91.87% |
+| GoogLeNet | 86.72% | 85.37% |
+| CNN Ensemble | 92.00% | 91.67% |
 | Qwen-VL (zero-shot) | 35.345% | 29.611% |
 
-20 CNN experiments, 186 epochs. Seed 42; 224 x 224 images; 10,198 training, 2,550 validation, 3,712 test images. Five exact cross-split duplicates excluded from the original pool. Selection uses validation data only.
+23 CNN experiments, 216 epochs (281.03 minutes). The original 20 runs and 186 epochs were followed by three fine-tuning extensions of 10 epochs each. The follow-up test evaluation occurred after initial test exposure; it is not a new untouched test. Seed 42; 224 x 224 images; 10,198 training, 2,550 validation, 3,712 test images. Five exact cross-split duplicates excluded from the original pool. Selection uses validation data only.
 
 ## Environment
 
@@ -32,7 +32,7 @@ Core requirements use versions from the supplied environment snapshot; fresh ins
 
 Dataset: https://drive.google.com/drive/folders/1sP-dbbxmPKFSSk3aOuZtF3wMkvRsZz3e?usp=sharing
 
-Place the supplied data under `data/`. Preserve `cache/` (arrays and metadata), `artifacts/` (split.json, class_to_idx.json, runs, predictions, figures, Qwen records and logs) together. Cache fingerprints include file modification times; extraction or copying can change them. Stop on a fingerprint mismatch; do not force regeneration against existing trained artifacts. Fresh deduplicated split regeneration has not been fully verified.
+Place the supplied data under `data/`. Preserve `cache/` (arrays and metadata), `artifacts/` (split.json, class_to_idx.json, runs, predictions, figures, Qwen records and logs) together. Cache fingerprints include file modification times; extraction or copying can change them. Stop on a fingerprint mismatch; do not force regeneration against existing trained artifacts. Fresh deduplicated split regeneration has not been fully verified. The shared helper now refuses to rebuild a missing or mismatched cache over existing artifacts. Restore the original cache and data; do not bypass the fingerprint check.
 
 ## Execution order
 
@@ -42,9 +42,9 @@ Run `python preflight.py` from the completed project root using the existing ker
 |---|---|
 | 01_Data_Preparation | Data audit and fixed split |
 | 02_Custom_CNN | Five experiments, 30 epochs each; reuse completed runs |
-| 03_Pretrained_CNNs | Fifteen runs; 3 frozen or 2 fine-tuning epochs per run |
+| 03_Pretrained_CNNs | Fifteen original runs plus three fine-tuning extensions; reuse completed runs |
 | 04_Qwen_VL | Recalculate metrics from saved predictions; no model loading |
-| 05_Ensemble_and_Evaluation | Final evaluation and error analysis; RECOMPUTE_CNN=False reuses predictions |
+| 05_Ensemble_and_Evaluation | Final evaluation and error analysis; RECOMPUTE_CNN=True in the supplied notebook recomputes CNN predictions without training; set False to reuse saved predictions |
 | 06_Inference | CNN demo and optional external images in my_images/ |
 
 Keep debug switches disabled. Do not reduce epochs or overwrite completed runs. For fresh CNN evaluation, back up artifacts before setting RECOMPUTE_CNN=True. Cached label alignment does not independently establish within-class image identity.
@@ -58,3 +58,5 @@ Qwen/Qwen2-VL-2B-Instruct, zero-shot, 4-bit NF4 double quantization, greedy deco
 The final technical report is supplied as `Technical_Report.pdf`; report-generation scripts are not part of this delivery.
 
 Include executed notebooks 01–06, common.py, preflight.py, README, requirements files, Technical_Report.pdf, all best and per-epoch checkpoints (or accessible links), logs, figures, saved predictions and split metadata. Provide access to exact data/cache if not included. Keep my_images/ if needed for demo. Exclude .venv, __pycache__, temporary ZIP exports and redundant backups from delivery; retain local backups. Do not include credentials. External demo images have no verified ground truth; no external accuracy claimed.
+
+The supplied Notebook 06 mentions an optional 04a notebook which is not included; it is not needed for the saved-results workflow. GPU is required by the supplied preflight and inference notebook. The mixed-device Qwen results are the current release; a fresh single-device evaluation requires updating the audit and report.

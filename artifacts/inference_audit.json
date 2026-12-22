@@ -3,7 +3,7 @@
   "demo_images": 6,
   "cnn_predictions": 24,
   "ensemble_predictions": 6,
-  "ensemble_rule": "hard_all",
+  "ensemble_rule": "soft_pretrained",
   "custom_images": 4,
   "custom_success": 4,
   "custom_errors": 0,
@@ -12,5 +12,5 @@
   "retraining": false,
   "gpu": "NVIDIA GeForce RTX 2050",
   "demo_source": "Held-Out Test Set",
-  "mean_demo_wall_sec": 4.315971399996973
+  "mean_demo_wall_sec": 4.1324566333302455
 }

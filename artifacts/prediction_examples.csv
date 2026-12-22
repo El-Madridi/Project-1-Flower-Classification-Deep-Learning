@@ -1,17 +1,17 @@
 test_index,category,true_class,predicted_class,correct,agreeing_models,total_models,mean_probability_support
-317,Correct Predictions,wild rose,wild rose,True,4,4,0.9255473017692566
-2558,Correct Predictions,windflower,windflower,True,3,4,0.4718879759311676
-3157,Correct Predictions,monkshood,monkshood,True,2,4,0.4468427002429962
-2396,Correct Predictions,iris,iris,True,4,4,0.6951817274093628
-1612,Correct Predictions,daisy,daisy,True,4,4,0.8864909410476685
-1631,Correct Predictions,common dandelion,common dandelion,True,4,4,0.9379929900169373
-328,Correct Predictions,wild rose,wild rose,True,3,4,0.5930865406990051
-2835,Correct Predictions,rose,rose,True,4,4,0.9096002578735352
-3365,High-Agreement Mistakes,cyclamen,common tulip,False,4,4,0.9644100666046143
-1856,High-Agreement Mistakes,petunia,morning glory,False,4,4,0.9497733116149902
-2387,High-Agreement Mistakes,iris,yellow iris,False,4,4,0.9087015390396118
-692,High-Agreement Mistakes,balloon flower,iris,False,4,4,0.7736008167266846
-3638,High-Agreement Mistakes,camellia,mallow,False,4,4,0.7676172256469727
-1278,High-Agreement Mistakes,daffodil,common tulip,False,4,4,0.7538266181945801
-792,High-Agreement Mistakes,grape hyacinth,iris,False,4,4,0.701030433177948
-3666,High-Agreement Mistakes,mallow,wild geranium,False,4,4,0.6875707507133484
+313,Correct Predictions,wild rose,wild rose,True,3,3,0.6975095272064209
+2575,Correct Predictions,tree poppy,tree poppy,True,3,3,0.6059255599975586
+3179,Correct Predictions,frangipani,frangipani,True,3,3,0.942528247833252
+2409,Correct Predictions,iris,iris,True,3,3,0.9124180674552917
+1603,Correct Predictions,daisy,daisy,True,3,3,0.8523160815238953
+1623,Correct Predictions,daisy,daisy,True,3,3,0.7939555644989014
+326,Correct Predictions,wild rose,wild rose,True,3,3,0.9199041724205017
+2860,Correct Predictions,rose,rose,True,2,3,0.5355439782142639
+3365,High-Agreement Mistakes,cyclamen,common tulip,False,3,3,0.9494490623474121
+3638,High-Agreement Mistakes,camellia,mallow,False,3,3,0.909176766872406
+2529,High-Agreement Mistakes,windflower,japanese anemone,False,3,3,0.8844349980354309
+3208,High-Agreement Mistakes,clematis,rose,False,3,3,0.8656477332115173
+2387,High-Agreement Mistakes,iris,yellow iris,False,3,3,0.8488072752952576
+2069,High-Agreement Mistakes,sunflower,black-eyed susan,False,3,3,0.8268902897834778
+1856,High-Agreement Mistakes,petunia,morning glory,False,3,3,0.8175323605537415
+3618,High-Agreement Mistakes,camellia,wild rose,False,3,3,0.79549640417099

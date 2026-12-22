@@ -1,0 +1,11 @@
+FP1 - Completed follow-up release (saved results)
+
+1. Back up the entire project. Keep original data, cache and artifacts together.
+2. Activate the existing Python 3.11 CUDA environment. For a new environment see README.md.
+3. Run python preflight.py from the project root. It checks structure and mixed-device Qwen provenance; no training or downloads.
+4. Restart the kernel between notebooks. Do not rerun training notebooks just to view results. Open saved outputs of 01-03; do not force cache regeneration or retraining.
+5. Run 04 to audit saved Qwen predictions, 05 for evaluation (RECOMPUTE_CNN=False to reuse saved CNN predictions, True for fresh GPU evaluation), then 06 for GPU inference.
+6. Keep the updated Technical_Report.pdf and README.md together with the saved artifacts.
+
+Current release: 23 CNN runs, 216 epochs, 3712 test images. Qwen uses saved mixed RTX 2050/Tesla T4 records. No 04a notebook is required for this workflow. Follow-up test results are not a new untouched test.
+For GitHub, provide accessible links to original data/cache and checkpoints if excluded. Do not publish credentials or temporary environments. Stop on a cache mismatch; restore the original cache and dataset rather than overwriting trained artifacts.
