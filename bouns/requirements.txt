@@ -1,5 +1,11 @@
-streamlit>=1.40,<2
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.6.0+cpu
+torchvision==0.21.0+cpu
+streamlit>=1.40
 numpy
 pandas
 pillow
 matplotlib
+scikit-learn
+scipy
+tqdm
