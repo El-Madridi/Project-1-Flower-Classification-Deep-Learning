@@ -1,0 +1,31 @@
+{
+  "passed_checks": 24,
+  "total_checks": 24,
+  "verification_score": 100.0,
+  "checks": {
+    "Random seed": true,
+    "Stratified split": true,
+    "Deduplication enabled": true,
+    "Training size": true,
+    "Validation size": true,
+    "Test set preserved": true,
+    "Training ratio": true,
+    "Validation ratio": true,
+    "Class mapping size": true,
+    "Class mapping consistency": true,
+    "Training class coverage": true,
+    "Validation class coverage": true,
+    "Testing class coverage": true,
+    "Train/Validation separation": true,
+    "Train/Test separation": true,
+    "Validation/Test separation": true,
+    "Excluded images accounted for": true,
+    "Dataset statistics saved": true,
+    "Summary consistency": true,
+    "Corrected split reuse": true,
+    "Figure: fig_samples.png": true,
+    "Figure: fig_class_distribution.png": true,
+    "Figure: fig_split_distribution.png": true,
+    "Figure: fig_augmentation.png": true
+  }
+}

@@ -1,0 +1,12 @@
+# Install CUDA PyTorch separately; see README.
+numpy==2.4.6
+pandas==3.1.2
+pillow==13.0.0
+matplotlib==3.11.2
+scikit-learn==1.9.1
+scipy==1.17.1
+tqdm==4.70.2
+reportlab==5.1.3
+ipykernel==7.4.0
+jupyterlab==4.7.0
+ipywidgets==8.1.9

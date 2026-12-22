@@ -1,0 +1,50 @@
+{
+ "name": "resnet50_frozen_lr0.0001",
+ "config": {
+  "model": "ResNet50",
+  "stage": "frozen",
+  "augment": true,
+  "extra": "unfrozen=head only",
+  "lr": 0.0001,
+  "epochs": 3,
+  "weight_decay": 0.0001,
+  "label_smoothing": 0.1,
+  "head_lr_mult": 1.0,
+  "batch_size": 16,
+  "optimizer": "AdamW",
+  "scheduler": "OneCycle",
+  "amp": true,
+  "seed": 42
+ },
+ "total_params": 23721128,
+ "trainable_params": 213096,
+ "train_loss": [
+  4.2250706760012235,
+  3.61542419766323,
+  3.4475562095080994
+ ],
+ "train_acc": [
+  0.10139242988821337,
+  0.24014512649539124,
+  0.28436948421259073
+ ],
+ "val_loss": [
+  3.706473365858489,
+  3.3589207050847074,
+  3.3043052617241355
+ ],
+ "val_acc": [
+  0.20823529411764705,
+  0.2937254901960784,
+  0.31019607843137254
+ ],
+ "epoch_time": [
+  94.5066294670105,
+  71.08415722846985,
+  66.05411434173584
+ ],
+ "best_val_acc": 0.31019607843137254,
+ "best_epoch": 3,
+ "train_time_sec": 232.79532146453857,
+ "epochs_run": 3
+}

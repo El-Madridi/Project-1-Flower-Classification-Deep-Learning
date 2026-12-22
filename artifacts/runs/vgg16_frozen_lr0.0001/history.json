@@ -1,0 +1,50 @@
+{
+ "name": "vgg16_frozen_lr0.0001",
+ "config": {
+  "model": "VGG16",
+  "stage": "frozen",
+  "augment": true,
+  "extra": "unfrozen=head only",
+  "lr": 0.0001,
+  "epochs": 3,
+  "weight_decay": 0.0001,
+  "label_smoothing": 0.1,
+  "head_lr_mult": 1.0,
+  "batch_size": 8,
+  "optimizer": "AdamW",
+  "scheduler": "OneCycle",
+  "amp": true,
+  "seed": 42
+ },
+ "total_params": 134686632,
+ "trainable_params": 426088,
+ "train_loss": [
+  3.576130313764813,
+  2.6106359023958077,
+  2.4652539440921113
+ ],
+ "train_acc": [
+  0.2368111394391057,
+  0.4718572269072367,
+  0.5182388703667385
+ ],
+ "val_loss": [
+  2.3865541639514998,
+  2.0088099654515585,
+  1.9627451848983766
+ ],
+ "val_acc": [
+  0.4780392156862745,
+  0.5623529411764706,
+  0.5780392156862745
+ ],
+ "epoch_time": [
+  131.3954725265503,
+  127.33026647567749,
+  133.87583184242249
+ ],
+ "best_val_acc": 0.5780392156862745,
+ "best_epoch": 3,
+ "train_time_sec": 400.9628279209137,
+ "epochs_run": 3
+}

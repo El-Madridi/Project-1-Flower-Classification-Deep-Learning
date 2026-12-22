@@ -1,0 +1,14 @@
+{
+  "total_predictions": 3712,
+  "unique_indices": 3712,
+  "missing_indices": 0,
+  "duplicate_indices": 0,
+  "rtx2050_predictions": 2191,
+  "tesla_t4_predictions": 1521,
+  "rtx2050_total_sec": 1489.966963600018,
+  "tesla_t4_total_sec": 598.1969916610028,
+  "rtx2050_sec_per_image": 0.6800396912825276,
+  "tesla_t4_sec_per_image": 0.39329190773241474,
+  "combined_total_sec": 2088.163955261021,
+  "combined_sec_per_image": 0.562544168981956
+}

@@ -1,0 +1,45 @@
+{
+ "name": "vgg16_finetune_u1_lr1e-05",
+ "config": {
+  "model": "VGG16",
+  "stage": "finetune",
+  "augment": true,
+  "extra": "unfrozen blocks=1",
+  "lr": 1e-05,
+  "epochs": 2,
+  "weight_decay": 0.0001,
+  "label_smoothing": 0.1,
+  "head_lr_mult": 10,
+  "batch_size": 8,
+  "optimizer": "AdamW",
+  "scheduler": "OneCycle",
+  "amp": true,
+  "seed": 42
+ },
+ "total_params": 134686632,
+ "trainable_params": 7505512,
+ "train_loss": [
+  1.2738073666812533,
+  1.2543364565240143
+ ],
+ "train_acc": [
+  0.9263581094332222,
+  0.9275348107472053
+ ],
+ "val_loss": [
+  1.3984226742445254,
+  1.2726249981394
+ ],
+ "val_acc": [
+  0.6686274509803921,
+  0.6988235294117647
+ ],
+ "epoch_time": [
+  146.91530513763428,
+  144.96478486061096
+ ],
+ "best_val_acc": 0.6988235294117647,
+ "best_epoch": 2,
+ "train_time_sec": 296.21703910827637,
+ "epochs_run": 2
+}

@@ -1,0 +1,19 @@
+test_index,category,true_class,predicted_class,raw_output
+2024,Correct Predictions,sunflower,sunflower,sunflower
+2953,Correct Predictions,morning glory,morning glory,morning glory
+1316,Correct Predictions,poinsettia,poinsettia,poinsettia
+3191,Correct Predictions,frangipani,frangipani,frangipani
+1323,Correct Predictions,poinsettia,poinsettia,poinsettia
+595,Correct Predictions,yellow iris,yellow iris,yellow iris
+2832,Wrong Labels,rose,red ginger,red ginger
+2142,Wrong Labels,geranium,wild geranium,wild geranium
+2685,Wrong Labels,azalea,purple coneflower,purple coneflower
+2763,Wrong Labels,rose,yellow iris,yellow iris
+2902,Wrong Labels,thorn apple,canterbury bells,canterbury bells
+3598,Wrong Labels,bougainvillea,purple coneflower,purple coneflower
+3697,Invalid Outputs,bromelia,INVALID,globe flower
+685,Invalid Outputs,peruvian lily,INVALID,alstroemeria
+182,Invalid Outputs,common tulip,INVALID,tulip
+2865,Invalid Outputs,rose,INVALID,white iris
+1739,Invalid Outputs,common dandelion,INVALID,dandelil
+1668,Invalid Outputs,common dandelion,INVALID,dandelion

@@ -1,0 +1,6 @@
+# Optional Linux GPU inference environment, not needed for saved results.
+transformers==5.27.1
+bitsandbytes==0.51.0
+accelerate==1.16.0
+huggingface-hub>=2.4,<3
+safetensors==0.8.0

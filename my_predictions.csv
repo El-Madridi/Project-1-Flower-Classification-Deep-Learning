@@ -1,0 +1,5 @@
+file,prediction,ensemble_score,second,third,inference_time_sec,top_1_class,top_1_score,top_2_class,top_2_score,top_3_class,top_3_score,top_4_class,top_4_score,top_5_class,top_5_score,Custom CNN,VGG16,ResNet50,GoogLeNet
+Daisy.jpg,daisy,0.999992,windflower,osteospermum,4.4251,daisy,0.999992,windflower,0.0,osteospermum,0.0,barberton daisy,0.0,wild rose,0.0,daisy,daisy,daisy,daisy
+Dandelion.jpg,common dandelion,0.999979,marigold,colt's foot,3.6064,common dandelion,0.999979,marigold,6e-06,colt's foot,2e-06,globe thistle,1e-06,barberton daisy,1e-06,common dandelion,common dandelion,common dandelion,common dandelion
+Rose.jpg,rose,0.999972,camellia,artichoke,3.4437,rose,0.999972,camellia,1.4e-05,artichoke,3e-06,carnation,1e-06,common tulip,1e-06,rose,rose,rose,rose
+Sunflower.jpg,sunflower,0.99992,black-eyed susan,marigold,3.0601,sunflower,0.99992,black-eyed susan,1.4e-05,marigold,1.2e-05,daisy,9e-06,barberton daisy,9e-06,sunflower,sunflower,sunflower,sunflower

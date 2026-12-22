@@ -1,0 +1,50 @@
+{
+ "name": "googlenet_frozen_lr0.001",
+ "config": {
+  "model": "GoogLeNet",
+  "stage": "frozen",
+  "augment": true,
+  "extra": "unfrozen=head only",
+  "lr": 0.001,
+  "epochs": 3,
+  "weight_decay": 0.0001,
+  "label_smoothing": 0.1,
+  "head_lr_mult": 1.0,
+  "batch_size": 16,
+  "optimizer": "AdamW",
+  "scheduler": "OneCycle",
+  "amp": true,
+  "seed": 42
+ },
+ "total_params": 5706504,
+ "trainable_params": 106600,
+ "train_loss": [
+  3.4709004226163875,
+  2.451511032559353,
+  2.2735071709212615
+ ],
+ "train_acc": [
+  0.27005295155912923,
+  0.5348107472053344,
+  0.5859972543636007
+ ],
+ "val_loss": [
+  2.1322210684009626,
+  1.7092319879344866,
+  1.6453618560117833
+ ],
+ "val_acc": [
+  0.5313725490196078,
+  0.635686274509804,
+  0.6556862745098039
+ ],
+ "epoch_time": [
+  160.4837248325348,
+  76.65451693534851,
+  70.17756247520447
+ ],
+ "best_val_acc": 0.6556862745098039,
+ "best_epoch": 3,
+ "train_time_sec": 307.88208270072937,
+ "epochs_run": 3
+}

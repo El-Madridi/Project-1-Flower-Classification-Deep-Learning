@@ -1,0 +1,13 @@
+{
+  "cnn_models_evaluated": 4,
+  "ensemble_evaluated": true,
+  "qwen_evaluated": true,
+  "test_images": 3712,
+  "completed_systems": 6,
+  "required_systems": 6,
+  "best_accuracy_model": "ResNet50",
+  "best_macro_f1_model": "ResNet50",
+  "fastest_model": "Custom CNN",
+  "ensemble_time_is_estimated": true,
+  "training_time_scope": "selected runs only"
+}

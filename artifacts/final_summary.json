@@ -1,0 +1,260 @@
+{
+  "results": [
+    {
+      "model": "Custom CNN",
+      "accuracy": 0.78987,
+      "macro_f1": 0.76632,
+      "ms_per_image": 0.86015,
+      "invalid_rate": 0.0,
+      "params_M": 2.37287,
+      "train_min": 31.80328
+    },
+    {
+      "model": "VGG16",
+      "accuracy": 0.80065,
+      "macro_f1": 0.74614,
+      "ms_per_image": 12.82079,
+      "invalid_rate": 0.0,
+      "params_M": 134.68663,
+      "train_min": 5.49495
+    },
+    {
+      "model": "ResNet50",
+      "accuracy": 0.88901,
+      "macro_f1": 0.86769,
+      "ms_per_image": 4.66057,
+      "invalid_rate": 0.0,
+      "params_M": 23.72113,
+      "train_min": 6.47173
+    },
+    {
+      "model": "GoogLeNet",
+      "accuracy": 0.79903,
+      "macro_f1": 0.7483,
+      "ms_per_image": 2.44707,
+      "invalid_rate": 0.0,
+      "params_M": 5.7065,
+      "train_min": 2.93634
+    },
+    {
+      "model": "CNN Ensemble",
+      "accuracy": 0.88173,
+      "macro_f1": 0.86112,
+      "ms_per_image": 20.79213,
+      "invalid_rate": 0.0,
+      "params_M": 166.48714,
+      "train_min": 46.7063
+    },
+    {
+      "model": "Qwen-VL (zero-shot)",
+      "accuracy": 0.35345,
+      "macro_f1": 0.29611,
+      "ms_per_image": 562.54417,
+      "invalid_rate": 0.00943,
+      "params_M": 2208.9856,
+      "train_min": 0.0
+    }
+  ],
+  "best_variant": "hard_all",
+  "ensemble_vs_best_single": {
+    "best_single": "ResNet50",
+    "best_single_acc": 0.8890086206896551,
+    "ensemble_acc": 0.8817349137931034,
+    "fixed": 89,
+    "broken": 116,
+    "net_improvement": -27,
+    "gain_pp": -0.7273706896551713
+  },
+  "worst_classes": [
+    [
+      "sweet pea",
+      0.0
+    ],
+    [
+      "canterbury bells",
+      0.5
+    ],
+    [
+      "siam tulip",
+      0.5
+    ],
+    [
+      "garden phlox",
+      0.6
+    ],
+    [
+      "sword lily",
+      0.6206896551724138
+    ],
+    [
+      "cosmos",
+      0.6666666666666666
+    ],
+    [
+      "globe-flower",
+      0.6666666666666666
+    ],
+    [
+      "camellia",
+      0.676923076923077
+    ],
+    [
+      "carnation",
+      0.7037037037037037
+    ],
+    [
+      "balloon flower",
+      0.7083333333333334
+    ]
+  ],
+  "top_confusions_ensemble": [
+    [
+      "morning glory",
+      "wild rose",
+      8
+    ],
+    [
+      "camellia",
+      "rose",
+      8
+    ],
+    [
+      "carnation",
+      "rose",
+      7
+    ],
+    [
+      "windflower",
+      "wild geranium",
+      7
+    ],
+    [
+      "common tulip",
+      "rose",
+      5
+    ],
+    [
+      "rose",
+      "common tulip",
+      5
+    ],
+    [
+      "grape hyacinth",
+      "iris",
+      4
+    ],
+    [
+      "artichoke",
+      "spear thistle",
+      4
+    ],
+    [
+      "black-eyed susan",
+      "sunflower",
+      4
+    ],
+    [
+      "lotus",
+      "water lily",
+      4
+    ]
+  ],
+  "qwen": {
+    "model_id": "Qwen/Qwen2-VL-2B-Instruct",
+    "prompt": "constrained_lines",
+    "prompt_selected_using": "validation",
+    "test_acc": 0.35344827586206895,
+    "test_macro_f1": 0.2961123364914968,
+    "invalid_rate": 0.009428879310344827,
+    "n_test": 3712,
+    "classes_covered": 104,
+    "correct_predictions": 1312,
+    "incorrect_predictions": 2400,
+    "valid_predictions": 3677,
+    "invalid_predictions": 35,
+    "ms_per_image": 562.544168981956,
+    "sec_per_image": 0.562544168981956,
+    "total_inference_sec": 2088.163955261021,
+    "total_inference_min": 34.80273258768368,
+    "timed_predictions": 3712,
+    "timing_method": "Mixed hardware recorded inference; not a controlled benchmark",
+    "throughput_images_per_sec": 1.777638192943523,
+    "n_params_billion": 2.2089856,
+    "stored_parameter_count": 2208985600,
+    "parameter_count_type": "Stored parameter count after quantization",
+    "quantization": "4-bit NF4",
+    "double_quantization": true,
+    "model_memory_gib": 1.3577210009098053,
+    "model_memory_gb": 1.457841824,
+    "peak_gpu_memory_gib": 1.5020503997802734,
+    "peak_gpu_memory_gb": 1.612814336,
+    "peak_memory_scope": "Colab T4 inference session only; RTX 2050 model-load metadata separate",
+    "batch_size": 1,
+    "gpu": "RTX 2050 + Tesla T4",
+    "classification": "Zero-Shot",
+    "training_required": false,
+    "train_time_sec": 0.0,
+    "seed": 42,
+    "full_test_evaluation": true,
+    "invalid_outputs_counted_as_incorrect": true,
+    "test_dataset_used_for_prompt_selection": false,
+    "execution_mode": "REUSE_RESULTS",
+    "hardware_audit": {
+      "total_predictions": 3712,
+      "unique_indices": 3712,
+      "missing_indices": 0,
+      "duplicate_indices": 0,
+      "rtx2050_predictions": 2191,
+      "tesla_t4_predictions": 1521,
+      "rtx2050_total_sec": 1489.966963600018,
+      "tesla_t4_total_sec": 598.1969916610028,
+      "rtx2050_sec_per_image": 0.6800396912825276,
+      "tesla_t4_sec_per_image": 0.39329190773241474,
+      "combined_total_sec": 2088.163955261021,
+      "combined_sec_per_image": 0.562544168981956
+    }
+  },
+  "evaluation_status": {
+    "completed_systems": 6,
+    "required_systems": 6,
+    "cnn_models_completed": 4,
+    "ensemble_completed": true,
+    "qwen_completed": true,
+    "qwen_status": "Completed"
+  },
+  "dataset": {
+    "classes": 104,
+    "train_images": 10198,
+    "validation_images": 2550,
+    "test_images": 3712,
+    "seed": 42,
+    "exact_cross_split_duplicates_removed": 5
+  },
+  "training_summary": {
+    "cnn_architectures": 4,
+    "experiments": 20,
+    "total_epochs": 186,
+    "total_training_minutes": 205.13986440499622,
+    "total_training_hours": 3.4189977400832703
+  },
+  "best_models": {
+    "accuracy": "ResNet50",
+    "macro_f1": "ResNet50",
+    "inference_speed": "Custom CNN"
+  },
+  "per_class_analysis": {
+    "classes_analyzed": 104,
+    "macro_f1": 0.8611236831983562,
+    "pearson_correlation": 0.10622234531228153,
+    "spearman_correlation": -0.04925611819500511
+  },
+  "limitations": [
+    "Pretrained CNN training epochs were reduced due to time and hardware constraints.",
+    "Ensemble inference time is estimated from individual model forward times and combination time.",
+    "Automatic regeneration of the deduplicated split from scratch was not fully verified.",
+    "Class imbalance may affect per-class performance.",
+    "Hard voting scores are not calibrated probabilities.",
+    "Qwen inference used different image subsets on RTX 2050 and Tesla T4; timing is not a controlled benchmark.",
+    "Cached CNN predictions are checked against label order, not independently regenerated unless RECOMPUTE_CNN is enabled."
+  ]
+}

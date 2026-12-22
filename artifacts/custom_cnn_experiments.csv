@@ -1,0 +1,6 @@
+run,model,stage,augmentation,lr,extra,epochs,batch,trainable_M,best_epoch,best_val_acc,final_train_acc,train_time_min,final_val_acc,train_acc_at_best_epoch,generalization_gap,best_epoch_gap
+custom_A_noaug_lr0.001_do0.3,Custom CNN,scratch,False,0.001,dropout=0.3,30,32,2.37,29,0.7349,0.9996,12.8,0.7345098039215686,0.999901941557168,0.2651,0.265
+custom_B_aug_lr0.001_do0.3,Custom CNN,scratch,True,0.001,dropout=0.3,30,32,2.37,28,0.7757,0.8846,31.6,0.7713725490196078,0.8799764659737204,0.1132,0.1043
+custom_C_aug_lr0.0001_do0.3,Custom CNN,scratch,True,0.0001,dropout=0.3,30,32,2.37,29,0.6369,0.6311,27.6,0.6313725490196078,0.6282604432241616,-0.0003,-0.0086
+custom_D_aug_lr0.001_do0,Custom CNN,scratch,True,0.001,dropout=0.0,30,32,2.37,29,0.7894,0.9516,31.8,0.7886274509803921,0.9528338889978427,0.163,0.1634
+custom_E_aug_lr0.001_do0.5,Custom CNN,scratch,True,0.001,dropout=0.5,30,32,2.37,30,0.7592,0.8245,31.4,0.7592156862745097,0.8244753873308492,0.0653,0.0653

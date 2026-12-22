@@ -1,0 +1,4 @@
+prompt,total_predictions,valid_predictions,invalid_predictions,invalid_rate
+basic,507,201,306,0.6035502958579881
+constrained,507,486,21,0.04142011834319527
+constrained_lines,507,502,5,0.009861932938856016

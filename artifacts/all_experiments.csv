@@ -1,0 +1,21 @@
+run,model,stage,augmentation,lr,extra,epochs,batch,trainable_M,best_epoch,best_val_acc,final_train_acc,train_time_min,verified_epochs,verified_train_min
+googlenet_frozen_lr0.0001,GoogLeNet,frozen,True,0.0001,unfrozen=head only,3,16,0.11,3,0.2863,0.2406,3.2,3,3.217658301194509
+resnet50_frozen_lr0.0001,ResNet50,frozen,True,0.0001,unfrozen=head only,3,16,0.21,3,0.3102,0.2844,3.9,3,3.8799220244089763
+vgg16_frozen_lr0.0001,VGG16,frozen,True,0.0001,unfrozen=head only,3,8,0.43,3,0.578,0.5182,6.7,3,6.6827137986818945
+custom_C_aug_lr0.0001_do0.3,Custom CNN,scratch,True,0.0001,dropout=0.3,30,32,2.37,29,0.6369,0.6311,27.6,30,27.61704571644465
+googlenet_frozen_lr0.001,GoogLeNet,frozen,True,0.001,unfrozen=head only,3,16,0.11,3,0.6557,0.586,5.1,3,5.131368045012156
+vgg16_frozen_lr0.001,VGG16,frozen,True,0.001,unfrozen=head only,3,8,0.43,3,0.6675,0.5778,7.0,3,6.9605522632598875
+googlenet_finetune_u1_lr1e-05,GoogLeNet,finetune,True,1e-05,unfrozen blocks=1,2,16,2.43,2,0.6824,0.6655,2.3,2,2.3024379213651023
+vgg16_finetune_u1_lr1e-05,VGG16,finetune,True,1e-05,unfrozen blocks=1,2,8,7.51,2,0.6988,0.9275,4.9,2,4.936950651804606
+resnet50_frozen_lr0.001,ResNet50,frozen,True,0.001,unfrozen=head only,3,16,0.21,3,0.7278,0.7098,4.3,3,4.309634935855866
+custom_A_noaug_lr0.001_do0.3,Custom CNN,scratch,False,0.001,dropout=0.3,30,32,2.37,29,0.7349,0.9996,12.8,30,12.767957750956217
+custom_E_aug_lr0.001_do0.5,Custom CNN,scratch,True,0.001,dropout=0.5,30,32,2.37,30,0.7592,0.8245,31.4,30,31.38136576016744
+vgg16_finetune_u1_lr0.0001,VGG16,finetune,True,0.0001,unfrozen blocks=1,2,8,7.51,2,0.7631,0.8354,5.2,2,5.159227899710337
+resnet50_finetune_u1_lr1e-05,ResNet50,finetune,True,1e-05,unfrozen blocks=1,2,16,15.18,2,0.7643,0.779,7.2,2,7.227164121468862
+googlenet_finetune_u1_lr0.0001,GoogLeNet,finetune,True,0.0001,unfrozen blocks=1,2,16,2.43,2,0.7655,0.7457,2.2,2,2.210500427087148
+custom_B_aug_lr0.001_do0.3,Custom CNN,scratch,True,0.001,dropout=0.3,30,32,2.37,28,0.7757,0.8846,31.6,30,31.596561535199484
+custom_D_aug_lr0.001_do0,Custom CNN,scratch,True,0.001,dropout=0.0,30,32,2.37,29,0.7894,0.9516,31.8,30,31.80327582359314
+googlenet_finetune_u2_lr0.0001,GoogLeNet,finetune,True,0.0001,unfrozen blocks=2,2,16,3.81,2,0.7984,0.7757,2.9,2,2.936342215538025
+vgg16_finetune_u2_lr0.0001,VGG16,finetune,True,0.0001,unfrozen blocks=2,2,8,13.41,2,0.8004,0.8388,5.5,2,5.494952611128489
+resnet50_finetune_u1_lr0.0001,ResNet50,finetune,True,0.0001,unfrozen blocks=1,2,16,15.18,2,0.8624,0.9043,3.1,2,3.0525003115336102
+resnet50_finetune_u2_lr0.0001,ResNet50,finetune,True,0.0001,unfrozen blocks=2,2,16,22.28,2,0.8863,0.9104,6.5,2,6.471732290585836

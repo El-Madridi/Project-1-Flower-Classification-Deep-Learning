@@ -1,0 +1,15 @@
+{
+  "seed": 42,
+  "total_validation_images": 2550,
+  "classes": 104,
+  "classes_covered": 104,
+  "max_images_per_class": 5,
+  "classes_below_maximum": 12,
+  "images_per_prompt": 507,
+  "prompt_strategies": 3,
+  "total_predictions": 1521,
+  "sampling_without_replacement": true,
+  "sampling_policy": "min(5, available_validation_images)",
+  "test_dataset_used": false,
+  "batch_size": 1
+}

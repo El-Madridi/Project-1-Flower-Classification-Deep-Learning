@@ -1,0 +1,49 @@
+model,true,predicted,count
+Custom CNN,carnation,rose,10
+Custom CNN,windflower,wild geranium,9
+Custom CNN,camellia,rose,9
+Custom CNN,rose,common tulip,8
+Custom CNN,windflower,wild rose,7
+Custom CNN,morning glory,wild rose,7
+Custom CNN,wild geranium,wild rose,6
+Custom CNN,daisy,common dandelion,6
+VGG16,wild geranium,wild rose,16
+VGG16,wild rose,wild geranium,9
+VGG16,common dandelion,sunflower,8
+VGG16,windflower,wild geranium,8
+VGG16,rose,wild rose,7
+VGG16,snapdragon,rose,6
+VGG16,carnation,rose,6
+VGG16,monkshood,iris,6
+ResNet50,rose,common tulip,7
+ResNet50,mallow,wild geranium,6
+ResNet50,common tulip,rose,5
+ResNet50,grape hyacinth,iris,4
+ResNet50,black-eyed susan,sunflower,4
+ResNet50,pink primrose,wild geranium,3
+ResNet50,common tulip,magnolia,3
+ResNet50,wild rose,pink primrose,3
+GoogLeNet,wild rose,windflower,12
+GoogLeNet,windflower,wild geranium,12
+GoogLeNet,morning glory,wild rose,9
+GoogLeNet,carnation,rose,8
+GoogLeNet,camellia,rose,8
+GoogLeNet,wild rose,pink primrose,7
+GoogLeNet,wild geranium,wild rose,7
+GoogLeNet,wild geranium,iris,6
+CNN Ensemble,morning glory,wild rose,8
+CNN Ensemble,camellia,rose,8
+CNN Ensemble,carnation,rose,7
+CNN Ensemble,windflower,wild geranium,7
+CNN Ensemble,common tulip,rose,5
+CNN Ensemble,rose,common tulip,5
+CNN Ensemble,grape hyacinth,iris,4
+CNN Ensemble,artichoke,spear thistle,4
+Qwen-VL (zero-shot),iris,purple coneflower,156
+Qwen-VL (zero-shot),common dandelion,daffodil,110
+Qwen-VL (zero-shot),wild rose,wild geranium,68
+Qwen-VL (zero-shot),buttercup,canterbury bells,65
+Qwen-VL (zero-shot),spear thistle,globe thistle,56
+Qwen-VL (zero-shot),iris,yellow iris,50
+Qwen-VL (zero-shot),morning glory,purple coneflower,49
+Qwen-VL (zero-shot),wild rose,pink primrose,46

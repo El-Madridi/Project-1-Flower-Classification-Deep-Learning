@@ -1,0 +1,9 @@
+{
+  "original_predictions": 2191,
+  "colab_predictions": 1521,
+  "total_predictions": 3712,
+  "colab_total_sec": 598.1969916610028,
+  "colab_sec_per_image": 0.39329190773241474,
+  "peak_gpu_allocated_gib_this_session": 1.5020503997802734,
+  "gpu": "Tesla T4"
+}

@@ -1,0 +1,45 @@
+{
+ "name": "googlenet_finetune_u2_lr0.0001",
+ "config": {
+  "model": "GoogLeNet",
+  "stage": "finetune",
+  "augment": true,
+  "extra": "unfrozen blocks=2",
+  "lr": 0.0001,
+  "epochs": 2,
+  "weight_decay": 0.0001,
+  "label_smoothing": 0.1,
+  "head_lr_mult": 10,
+  "batch_size": 16,
+  "optimizer": "AdamW",
+  "scheduler": "OneCycle",
+  "amp": true,
+  "seed": 42
+ },
+ "total_params": 5706504,
+ "trainable_params": 3809736,
+ "train_loss": [
+  1.9901273588405728,
+  1.6462817568946384
+ ],
+ "train_acc": [
+  0.66022749558737,
+  0.7757403412433811
+ ],
+ "val_loss": [
+  1.0292392692378922,
+  0.8957736022332136
+ ],
+ "val_acc": [
+  0.7576470588235295,
+  0.7984313725490196
+ ],
+ "epoch_time": [
+  75.77410292625427,
+  99.27489519119263
+ ],
+ "best_val_acc": 0.7984313725490196,
+ "best_epoch": 2,
+ "train_time_sec": 176.1805329322815,
+ "epochs_run": 2
+}

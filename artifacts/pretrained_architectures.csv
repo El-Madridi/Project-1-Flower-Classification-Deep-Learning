@@ -1,0 +1,10 @@
+model,setting,total_M,trainable_M,trainable_pct
+VGG16,frozen,134.69,0.43,0.32
+VGG16,fine-tune 1 block(s),134.69,7.51,5.57
+VGG16,fine-tune 2 block(s),134.69,13.41,9.95
+ResNet50,frozen,23.72,0.21,0.9
+ResNet50,fine-tune 1 block(s),23.72,15.18,63.98
+ResNet50,fine-tune 2 block(s),23.72,22.28,93.91
+GoogLeNet,frozen,5.71,0.11,1.87
+GoogLeNet,fine-tune 1 block(s),5.71,2.43,42.63
+GoogLeNet,fine-tune 2 block(s),5.71,3.81,66.76

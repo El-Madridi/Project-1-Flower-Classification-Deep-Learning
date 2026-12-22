@@ -1,0 +1,13 @@
+{
+  "model_id": "Qwen/Qwen2-VL-2B-Instruct",
+  "prompt": "constrained_lines",
+  "gpu": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "transformers": "5.27.1",
+  "bitsandbytes": "0.51.0",
+  "batch_size": 1,
+  "max_new_tokens": 16,
+  "do_sample": false,
+  "quantization": "4-bit NF4"
+}

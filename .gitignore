@@ -1,0 +1,40 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Dataset and generated cache
+/data/
+/cache/
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+
+# Temporary files and backups
+/backups/
+/qwen_colab_export/
+*.zip
+*.tmp
+*.log
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Redundant artifact backups
+*.backup
+/artifacts/split_original.json
+/artifacts/split_verified_backup.json

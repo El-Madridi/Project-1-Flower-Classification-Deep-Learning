@@ -1,0 +1,333 @@
+prompt,image_index,true_class,raw_output
+basic,13,pink primrose,Flax flower
+basic,103,pink primrose,Lilac
+basic,166,pink primrose,Primrose
+basic,189,pink primrose,Primrose
+basic,265,pink primrose,Primrose
+basic,272,hard-leaved pocket orchid,Cypripedium
+basic,275,hard-leaved pocket orchid,Cypripedium
+basic,280,hard-leaved pocket orchid,Orchid
+basic,295,hard-leaved pocket orchid,Cypripedium
+basic,296,hard-leaved pocket orchid,Cypripedium
+basic,350,snapdragon,Toadflax
+basic,435,trumpet creeper,Trumpet flower
+basic,445,trumpet creeper,Orange trumpet flower
+basic,462,trumpet creeper,Trumpet flower
+basic,472,blackberry lily,Tortoise shell
+basic,523,common tulip,Tulip
+basic,524,common tulip,Tulip
+basic,569,common tulip,Tulip
+basic,724,common tulip,Tulip
+basic,776,common tulip,Tulip
+basic,936,wild rose,Rosa rugosa
+basic,1226,wild rose,Rosa canina
+basic,1453,wild rose,Dog Rose
+basic,1629,colt's foot,Coltsfoot
+basic,1647,colt's foot,Coltsfoot
+basic,1649,colt's foot,Coltsfoot
+basic,1653,colt's foot,Coltsfoot
+basic,1660,colt's foot,Coltsfoot
+basic,1682,king protea,Paeonia lactiflora
+basic,1729,king protea,Pineapple Flower
+basic,1746,king protea,Protea
+basic,1748,king protea,Protea
+basic,1883,spear thistle,Thistle
+basic,1936,spear thistle,Thistle
+basic,1962,spear thistle,Thistle
+basic,1963,spear thistle,Thistle
+basic,1966,spear thistle,Thistle
+basic,2028,yellow iris,Daylily
+basic,2256,globe-flower,Yellow flower
+basic,2257,globe-flower,Anemone
+basic,2258,globe-flower,Ranunculus
+basic,2261,globe-flower,Trollius
+basic,2272,purple coneflower,Echinacea
+basic,2294,purple coneflower,Echinacea
+basic,2306,purple coneflower,Echinacea
+basic,2307,purple coneflower,coneflower
+basic,2310,purple coneflower,Echinacea
+basic,2339,peruvian lily,Alstroemeria
+basic,2340,peruvian lily,Alstroemeria
+basic,2352,peruvian lily,Yellow flower
+basic,2367,peruvian lily,Alstroemeria
+basic,2371,peruvian lily,Alstroemeria
+basic,2379,balloon flower,Bluebell
+basic,2395,balloon flower,Bluebell
+basic,2399,balloon flower,Bluebell
+basic,2435,balloon flower,Platycodon grandiflorus
+basic,2440,balloon flower,Bluebell
+basic,2464,giant white arum lily,calla lily
+basic,2470,giant white arum lily,calla lily
+basic,2479,giant white arum lily,calla lily
+basic,2482,giant white arum lily,Calla lily
+basic,2487,giant white arum lily,calla lily
+basic,2490,canterbury bells,Campanula
+basic,2491,canterbury bells,Campanula
+basic,2504,canterbury bells,Campanula
+basic,2508,canterbury bells,Campanula
+basic,2512,fire lily,Lily
+basic,2516,fire lily,Glory lily
+basic,2523,fire lily,Glory lily
+basic,2527,fire lily,gloriosa
+basic,2539,pincushion flower,Bluebell
+basic,2593,pincushion flower,Scabiosa
+basic,2610,pincushion flower,Scabiosa
+basic,2618,pincushion flower,scabiosa
+basic,2620,pincushion flower,scabious
+basic,2632,fritillary,Snake's Head Fritillary
+basic,2639,fritillary,Snake's Head Fritillary
+basic,2641,fritillary,Snake's Head Fritillary
+basic,2672,fritillary,Snake's Head Fritillary
+basic,2673,red ginger,Alpinia officinarum
+basic,2704,grape hyacinth,Bluebell
+basic,2720,grape hyacinth,Bluebell
+basic,2752,grape hyacinth,Bluebell
+basic,2775,grape hyacinth,bluebell
+basic,2776,grape hyacinth,Bluebell
+basic,2793,corn poppy,Poppy
+basic,2814,corn poppy,Poppy
+basic,2831,corn poppy,Poppy
+basic,2836,corn poppy,Poppy
+basic,2856,corn poppy,Poppy
+basic,2864,prince of wales feathers,Cockscomb
+basic,2869,prince of wales feathers,Celosia
+basic,2876,prince of wales feathers,Celosia
+basic,2879,prince of wales feathers,Celosia
+basic,2884,stemless gentian,Bluebell
+basic,2900,stemless gentian,bluebell
+basic,2901,stemless gentian,bluebell
+basic,2904,stemless gentian,bluebell
+basic,2905,stemless gentian,bluebell
+basic,2962,artichoke,Thistle
+basic,3005,artichoke,Thistle
+basic,3030,artichoke,Thistle
+basic,3040,sweet william,Dianthus
+basic,3045,sweet william,Dianthus
+basic,3060,sweet william,Dianthus
+basic,3075,sweet william,Dianthus
+basic,3081,sweet william,Dianthus
+basic,3145,sweet pea,Lysimachia
+basic,3151,sweet pea,Purple flower
+basic,3159,sweet pea,Rosa
+basic,3201,carnation,Carnations
+basic,3269,garden phlox,Phlox
+basic,3276,garden phlox,Phlox
+basic,3281,garden phlox,Phlox
+basic,3283,garden phlox,Phlox
+basic,3291,garden phlox,Phlox
+basic,3296,love in the mist,love-in-a-mist
+basic,3299,love in the mist,Love-in-a-mist
+basic,3304,love in the mist,blue flower
+basic,3305,love in the mist,Nigella
+basic,3315,love in the mist,Love-in-a-mist
+basic,3336,alpine sea holly,Blue thistle
+basic,3349,alpine sea holly,Thistle
+basic,3352,alpine sea holly,Sea Holly
+basic,3353,alpine sea holly,Thistle
+basic,3370,ruby-lipped cattleya,Cattleya
+basic,3372,ruby-lipped cattleya,Cattleya
+basic,3377,ruby-lipped cattleya,Orchid
+basic,3380,ruby-lipped cattleya,Orchid
+basic,3388,ruby-lipped cattleya,Cattleya
+basic,3409,cape flower,Narcissus
+basic,3412,cape flower,Lonicera periclymenum
+basic,3435,cape flower,Ranunculus
+basic,3437,cape flower,Lilium
+basic,3445,cape flower,Lycoris radiata
+basic,3451,great masterwort,astrantia
+basic,3459,great masterwort,astrantia
+basic,3461,great masterwort,astrantia
+basic,3467,great masterwort,astrantia
+basic,3469,great masterwort,astrantia
+basic,3489,siam tulip,Tumeric
+basic,3510,lenten rose,Helleborus
+basic,3526,lenten rose,Hellebore
+basic,3538,lenten rose,Helleborus
+basic,3540,lenten rose,Helleborus
+basic,3564,lenten rose,Helleborus
+basic,3691,wild geranium,Ranunculus
+basic,4311,barberton daisy,Gerbera
+basic,4444,sword lily,gladiolus
+basic,4446,sword lily,gladiolus
+basic,4465,sword lily,gladiolus
+basic,4467,sword lily,gladiolus
+basic,4487,sword lily,gladiolus
+basic,4606,bolero deep blue,Lysimachia
+basic,4608,bolero deep blue,Lysimachia
+basic,4612,bolero deep blue,Lysimachia
+basic,4616,bolero deep blue,Aristolochia
+basic,4807,marigold,Calendula
+basic,4856,marigold,Calendula
+basic,4897,marigold,Calendula
+basic,4898,marigold,Calendula
+basic,4919,buttercup,Trollius
+basic,4973,buttercup,Tansy
+basic,5135,buttercup,Trollius
+basic,5781,common dandelion,Dandelion
+basic,5875,common dandelion,Dandelion
+basic,5886,common dandelion,Dandelion
+basic,6023,common dandelion,Dandelion
+basic,6127,common dandelion,Dandelion
+basic,6173,tiger lily,Lilium
+basic,6174,tiger lily,Lily
+basic,6207,tiger lily,Lily
+basic,6223,tiger lily,Lily
+basic,6235,tiger lily,Lily
+basic,6497,wild pansy,Viola
+basic,6525,wild pansy,Viola
+basic,6527,wild pansy,Viola
+basic,6534,wild pansy,Viola
+basic,6535,wild pansy,Viola
+basic,6558,primula,Primrose
+basic,6559,primula,Purple flower
+basic,6624,primula,Primrose
+basic,6631,primula,Primrose
+basic,6636,primula,Primrose
+basic,7131,lilac hibiscus,Hollyhock
+basic,7142,lilac hibiscus,Lavender
+basic,7182,bishop of llandaff,Dahlia
+basic,7200,bishop of llandaff,Anemone
+basic,7203,bishop of llandaff,Red flower
+basic,7215,bishop of llandaff,Dahlia
+basic,7220,bishop of llandaff,Red flower
+basic,7241,gaura,dandelion
+basic,7244,gaura,White flower
+basic,7273,gaura,White clover
+basic,7303,gaura,Ligularia
+basic,7383,orange dahlia,Tithonia
+basic,7390,orange dahlia,Tithonia
+basic,7395,orange dahlia,Tithonia
+basic,7411,orange dahlia,Tithonia
+basic,7429,pink-yellow dahlia,Dahlia
+basic,7436,pink-yellow dahlia,Dahlia
+basic,7440,pink-yellow dahlia,Dahlia
+basic,7450,pink-yellow dahlia,Dahlia
+basic,7458,pink-yellow dahlia,Dahlia
+basic,7483,moon orchid,Orchid
+basic,7487,moon orchid,Orchid
+basic,7488,moon orchid,Orchid
+basic,7504,cautleya spicata,Canna
+basic,7505,cautleya spicata,Ligularia
+basic,7508,cautleya spicata,Lysimachia
+basic,7515,cautleya spicata,Coral root
+basic,7517,japanese anemone,Anemone
+basic,7529,japanese anemone,Anemone
+basic,7530,japanese anemone,Anemone
+basic,7540,japanese anemone,Anemone
+basic,7544,japanese anemone,Anemone
+basic,7644,silverbush,White bindweed
+basic,7652,silverbush,White bindweed
+basic,7659,silverbush,Bindweed
+basic,7660,silverbush,White bindweed
+basic,7661,silverbush,White bindweed
+basic,7666,californian poppy,California poppy
+basic,7671,californian poppy,California poppy
+basic,7694,californian poppy,California poppy
+basic,7700,californian poppy,California poppy
+basic,7711,californian poppy,California poppy
+basic,7756,spring crocus,Bluebell
+basic,7760,spring crocus,Crocus
+basic,7764,spring crocus,Crocus
+basic,7771,spring crocus,Crocus
+basic,7906,iris,Orchid
+basic,8634,windflower,Anemone
+basic,8662,windflower,Anemone
+basic,8689,windflower,Anemone
+basic,8702,windflower,Anemone
+basic,8781,windflower,Anemone
+basic,8819,tree poppy,Calypso
+basic,8852,tree poppy,White poppy
+basic,8892,tree poppy,Matilija poppy
+basic,8895,tree poppy,Matilija Poppy
+basic,8906,tree poppy,Matilija poppy
+basic,8911,bird of paradise,Orchid
+basic,9931,thorn apple,Datura
+basic,9938,thorn apple,Datura
+basic,9956,thorn apple,Datura
+basic,9957,thorn apple,Datura
+basic,9977,thorn apple,Datura
+basic,10111,morning glory,bluebell
+basic,10127,morning glory,Pansy
+basic,10138,morning glory,Blue pea
+basic,10232,morning glory,bluebell
+basic,10803,monkshood,Aconite
+basic,10807,monkshood,Aconite
+basic,10816,monkshood,Aconite
+basic,10817,monkshood,Aconite
+basic,10847,monkshood,Aconite
+basic,10880,frangipani,Plumeria
+basic,10938,frangipani,Plumeria
+basic,10971,frangipani,Plumeria
+basic,11003,frangipani,Plumeria
+basic,11008,frangipani,Plumeria
+basic,11081,clematis,Helleborus
+basic,11140,hibiscus,Hollyhock
+basic,11257,columbine,Bellflower
+basic,11329,columbine,Astrantia
+basic,11372,desert-rose,Adenium
+basic,11373,desert-rose,Adenium
+basic,11388,desert-rose,Adenium
+basic,11390,desert-rose,Adenium
+basic,11391,desert-rose,Adenium
+basic,11404,tree mallow,Althea
+basic,11662,cyclamen,Orchid
+basic,11708,watercress,Nasturtium
+basic,11711,watercress,Tropaeolum majus
+basic,11718,watercress,Tropaeolum
+basic,11774,watercress,Nasturtium
+basic,11777,watercress,Nasturtium
+basic,11803,canna lily,Canna
+basic,11843,globe thistle,Thistle
+basic,11856,globe thistle,Blue globe thistle
+basic,11857,globe thistle,Thistle
+basic,11893,globe thistle,Blue globe thistle
+basic,11915,globe thistle,Blue globe thistle
+basic,11923,hippeastrum,Amaryllis
+basic,11960,hippeastrum,Amaryllis
+basic,11966,hippeastrum,Amaryllis
+basic,11979,hippeastrum,Amaryllis
+basic,11997,hippeastrum,Amaryllis
+basic,12035,bee balm,Monarda
+basic,12050,bee balm,Monarda
+basic,12062,bee balm,Monarda
+basic,12112,bee balm,Monarda
+basic,12115,bee balm,Monarda
+basic,12136,pink quill,Bromeliad
+basic,12139,pink quill,Aloha
+basic,12140,pink quill,Tillandsia
+basic,12146,pink quill,Bromeliad
+basic,12509,camellia,Lavatera
+basic,12690,mexican petunia,Purple flower
+basic,12697,bromelia,Bromeliad
+basic,12700,bromelia,Tulip
+basic,12714,bromelia,Bromeliad
+basic,12718,bromelia,Bromeliad
+basic,12723,bromelia,Bromeliad
+basic,12735,blanket flower,Gaillardia
+basic,12750,blanket flower,Gaillardia
+constrained,523,common tulip,tulip
+constrained,2371,peruvian lily,alstroemeria
+constrained,2479,giant white arum lily,calla lily
+constrained,2482,giant white arum lily,calla lily
+constrained,2487,giant white arum lily,calla lily
+constrained,3510,lenten rose,helleborus
+constrained,4444,sword lily,gladiolus
+constrained,4446,sword lily,gladiolus
+constrained,4465,sword lily,gladiolus
+constrained,6636,primula,purple primrose
+constrained,7830,iris,purple iris
+constrained,8150,iris,purple iris
+constrained,8203,iris,purple iris
+constrained,9422,water lily,lily
+constrained,9603,rose,pink rose
+constrained,10938,frangipani,plumeria
+constrained,12035,bee balm,balm
+constrained,12050,bee balm,balm
+constrained,12062,bee balm,balm
+constrained,12112,bee balm,balm
+constrained,12115,bee balm,balm
+constrained_lines,2371,peruvian lily,alstroemeria
+constrained_lines,3075,sweet william,dianthus
+constrained_lines,3510,lenten rose,helleborus
+constrained_lines,4807,marigold,california poppy
+constrained_lines,12697,bromelia,globe flower

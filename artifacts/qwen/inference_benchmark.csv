@@ -1,0 +1,7 @@
+prompt,image_index,true_class,raw_output,predicted_class,valid,correct,inference_sec
+basic,1,pink primrose,Primrose,INVALID,False,False,2.2151262999977916
+basic,3,pink primrose,Flax,INVALID,False,False,0.6201567999669351
+constrained,1,pink primrose,pink primrose,pink primrose,True,True,0.9005595999769866
+constrained,3,pink primrose,canterbury bells,canterbury bells,True,False,1.0070390999899246
+constrained_lines,1,pink primrose,pink primrose,pink primrose,True,True,1.0395114999846555
+constrained_lines,3,pink primrose,canterbury bells,canterbury bells,True,False,0.785107399977278

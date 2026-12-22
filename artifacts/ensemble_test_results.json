@@ -1,0 +1,21 @@
+{
+  "variant": "hard_all",
+  "selected_using": "validation",
+  "included_models": [
+    "Custom CNN",
+    "VGG16",
+    "ResNet50",
+    "GoogLeNet"
+  ],
+  "test_images": 3712,
+  "test_accuracy": 0.8817349137931034,
+  "macro_f1": 0.8611236831983562,
+  "estimated_ms_per_image": 20.79212834038619,
+  "combination_ms_per_image": 0.0035509159370749016,
+  "best_single_cnn": "ResNet50",
+  "best_single_accuracy": 0.8890086206896551,
+  "gain_pp": -0.7273706896551713,
+  "fixed_images": 89,
+  "broken_images": 116,
+  "net_improvement": -27
+}

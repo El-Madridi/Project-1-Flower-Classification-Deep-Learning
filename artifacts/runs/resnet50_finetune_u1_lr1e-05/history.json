@@ -1,0 +1,45 @@
+{
+ "name": "resnet50_finetune_u1_lr1e-05",
+ "config": {
+  "model": "ResNet50",
+  "stage": "finetune",
+  "augment": true,
+  "extra": "unfrozen blocks=1",
+  "lr": 1e-05,
+  "epochs": 2,
+  "weight_decay": 0.0001,
+  "label_smoothing": 0.1,
+  "head_lr_mult": 10,
+  "batch_size": 16,
+  "optimizer": "AdamW",
+  "scheduler": "OneCycle",
+  "amp": true,
+  "seed": 42
+ },
+ "total_params": 23721128,
+ "trainable_params": 15177832,
+ "train_loss": [
+  1.9364180942216698,
+  1.6487871697660192
+ ],
+ "train_acc": [
+  0.6884683271229652,
+  0.7789762698568347
+ ],
+ "val_loss": [
+  1.1679522684508679,
+  1.1127359157450059
+ ],
+ "val_acc": [
+  0.743921568627451,
+  0.764313725490196
+ ],
+ "epoch_time": [
+  146.44037294387817,
+  283.09615778923035
+ ],
+ "best_val_acc": 0.764313725490196,
+ "best_epoch": 2,
+ "train_time_sec": 433.6298472881317,
+ "epochs_run": 2
+}
